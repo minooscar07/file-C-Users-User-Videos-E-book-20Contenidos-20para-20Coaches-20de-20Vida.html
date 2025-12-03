@@ -1,0 +1,8 @@
+echo "# file-C-Users-User-Videos-E-book-20Contenidos-20para-20Coaches-20de-20Vida.html" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/minooscar07/file-C-Users-User-Videos-E-book-20Contenidos-20para-20Coaches-20de-20Vida.html.git
+git push -u origin main
+
